@@ -1,9 +1,9 @@
 # MySQL 8 connection settings
-# Update these values to match your local environment
+# Copy this file to db.properties and adjust values for your local environment
 
 db.url=jdbc:mysql://localhost:3306/pos_preloved?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
 db.username=root
-db.password=
+db.password=your_mysql_password
 
 # HikariCP pool settings
 db.pool.size=10

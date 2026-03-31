@@ -40,8 +40,20 @@ Aplikasi ini memerlukan database bernama `pos_preloved`.
 
 Selanjutnya, sesuaikan konfigurasi koneksi database.
 
-1.  Buka file `src/main/resources/db.properties`.
-2.  Ubah baris `db.password` sesuai dengan password MySQL Anda. Contoh:
+1.  Salin file contoh konfigurasi:
+
+    ```bash
+    cp src/main/resources/db.properties.example src/main/resources/db.properties
+    ```
+
+    Jika menggunakan Windows PowerShell:
+
+    ```powershell
+    Copy-Item src/main/resources/db.properties.example src/main/resources/db.properties
+    ```
+
+2.  Buka file `src/main/resources/db.properties`.
+3.  Ubah baris `db.password` sesuai dengan password MySQL Anda. Contoh:
 
     ```properties
     # Ganti nilainya sesuai dengan password MySQL di komputer Anda

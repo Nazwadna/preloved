@@ -8,3 +8,25 @@ target/
 *.log
 .DS_Store
 Thumbs.db
+desktop.ini
+src/main/resources/db.properties
+
+# Env and local secret files
+.env
+.env.*
+*.local
+*.secret
+
+# Credentials and key materials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.pub
+
+# Temporary secret folders
+secrets/
+private/

@@ -81,6 +81,32 @@ Setelah konfigurasi selesai, Anda siap untuk menjalankan aplikasi.
 
     Jendela login aplikasi akan muncul di layar Anda.
 
+### 5. Build Release (Untuk Distribusi/Deploy)
+
+Untuk membuat artifact release (tanpa suffix `-SNAPSHOT`), jalankan:
+
+```bash
+mvn -Drevision=1.0.0 -DskipTests clean package
+```
+
+Jika menggunakan Windows PowerShell, gunakan versi dengan quote:
+
+```powershell
+mvn "-Drevision=1.0.0" "-DskipTests" clean package
+```
+
+Hasil build release akan tersedia di:
+
+```text
+target/pos-preloved-desktop-1.0.0.jar
+```
+
+Jalankan artifact release:
+
+```bash
+java -jar target/pos-preloved-desktop-1.0.0.jar
+```
+
 ### Penggunaan Pertama Kali
 
 Jika ini adalah pertama kalinya Anda menjalankan aplikasi, database pengguna akan kosong. Sebuah tombol **"Buat Akun Owner (Pertama Kali)"** akan muncul di halaman login. Klik tombol tersebut untuk membuat akun administrator pertama Anda.
